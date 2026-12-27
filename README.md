@@ -10,8 +10,8 @@ Product analyst with **8 years of experience** in quick-commerce forecasting and
 
 ## 🎯 Target Roles
 
-- **Lead/Staff Product Analyst** (remote ₹30 LPA+)
-- **Data & AI Product Manager** (remote ₹30 LPA+)
+- **Lead/Staff Product Analyst** 
+- **Data & AI Product Manager** 
 
 ---
 
