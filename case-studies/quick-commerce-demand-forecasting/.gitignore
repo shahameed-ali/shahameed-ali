@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.suo
+*~
+
+# Data (optional - uncomment if you don't want to commit)
+# data/raw/*
+# data/processed/*
+# data/forecasts/*
+# !data/raw/.gitkeep
+# !data/processed/.gitkeep
+# !data/forecasts/.gitkeep
+
+# Logs
+logs/
+*.log
+*.out
+
+# Environment variables
+.env
+*.env
+
+# Jupyter
+.ipynb_checkpoints
+
+# Vector indices
+vector_index/
+embeddings/*.bin
+
+# Test coverage
+.coverage
+htmlcov/
