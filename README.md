@@ -45,13 +45,10 @@ Product analyst with **8 years of experience** in quick-commerce forecasting and
 
 ## 🌟 Featured Projects
 
-### Quick-Commerce Demand Forecasting & Semantic-Layer/RAG Workflow
+### [Quick-Commerce Demand Forecasting & Semantic-Layer/RAG Workflow](https://github.com/shahameed-ali/quick-commerce-demand-forecasting)
 *A deep-dive case study on building end-to-end forecasting pipelines with semantic data access.*
 
-**Status:** `In Progress`  
 **Stack:** Python, dbt Cube.js, RAG, Vector DBs
-
-[View Case Study →](#) <!-- Add link once repo is ready -->
 
 ---
 
